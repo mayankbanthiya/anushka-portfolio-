@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EDE6DC"/>
+      <stop offset="55%" stop-color="#DFD4C5"/>
+      <stop offset="100%" stop-color="#CBBBA6"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#FAF6F0" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#FAF6F0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <!-- Architectural window shadow & sunlight -->
+  <polygon points="0,0 560,0 800,720 800,1000 180,1000" fill="url(#sun)"/>
+  <rect x="60" y="60" width="680" height="880" fill="none" stroke="#8C735B" stroke-opacity="0.22" stroke-width="1.5"/>
+  <!-- Minimalist editorial silhouette & arch -->
+  <path d="M220,940 L220,440 A180,180 0 0 1 580,440 L580,940 Z" fill="#F6F1EA" opacity="0.65"/>
+  <circle cx="400" cy="360" r="76" fill="#C4AE97"/>
+  <path d="M275,940 C285,680 315,520 400,520 C485,520 515,680 525,940 Z" fill="#2A2622"/>
+  <path d="M355,520 L400,620 L445,520" fill="none" stroke="#EDE6DC" stroke-width="2"/>
+  <!-- Editorial caption mark -->
+  <text x="400" y="135" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="8" fill="#6E5843" opacity="0.75">ATELIER · 04</text>
+</svg>

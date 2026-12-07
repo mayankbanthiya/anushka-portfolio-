@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="skBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4EFE7"/>
+      <stop offset="100%" stop-color="#DFD3C3"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B97A45"/>
+      <stop offset="100%" stop-color="#744520"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#skBg)"/>
+  <!-- Travertine plinth -->
+  <rect x="180" y="650" width="440" height="190" fill="#E6DDD0"/>
+  <rect x="180" y="650" width="440" height="18" fill="#EFE8DD"/>
+  <!-- Serum bottle -->
+  <rect x="335" y="420" width="130" height="230" rx="14" fill="url(#amber)"/>
+  <rect x="368" y="340" width="64" height="80" fill="#26221E"/>
+  <rect x="385" y="295" width="30" height="45" rx="6" fill="#26221E"/>
+  <!-- Minimalist label -->
+  <rect x="355" y="475" width="90" height="115" fill="#FAF7F2" opacity="0.92"/>
+  <line x1="375" y1="510" x2="425" y2="510" stroke="#8C735B" stroke-width="2"/>
+  <line x1="382" y1="530" x2="418" y2="530" stroke="#8C735B" stroke-width="1.2"/>
+  <!-- Soft botanical shadow -->
+  <ellipse cx="460" cy="650" rx="95" ry="12" fill="#9E8B76" opacity="0.28"/>
+</svg>

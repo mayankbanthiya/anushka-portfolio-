@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="glBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F3EE"/>
+      <stop offset="100%" stop-color="#E1D8CA"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#glBg)"/>
+  <!-- Sunlight refraction -->
+  <polygon points="150,0 480,0 640,1000 260,1000" fill="#FFFFFF" opacity="0.4"/>
+  <!-- Glass carafe -->
+  <path d="M350,270 L450,270 L435,380 C505,430 520,580 490,710 L310,710 C280,580 295,430 365,380 Z" fill="#FFFFFF" fill-opacity="0.45" stroke="#9C8E7B" stroke-width="2.5"/>
+  <!-- Tumbler -->
+  <rect x="515" y="575" width="95" height="135" rx="6" fill="#FFFFFF" fill-opacity="0.5" stroke="#9C8E7B" stroke-width="2"/>
+  <line x1="160" y1="710" x2="660" y2="710" stroke="#8C735B" stroke-opacity="0.4" stroke-width="1.5"/>
+</svg>

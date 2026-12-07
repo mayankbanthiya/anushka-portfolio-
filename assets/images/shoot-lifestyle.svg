@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="lfBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EFE9DF"/>
+      <stop offset="100%" stop-color="#D7C7B2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#lfBg)"/>
+  <!-- Oak table surface -->
+  <rect x="0" y="640" width="800" height="360" fill="#C9B39A"/>
+  <!-- Ceramic pour-over carafe -->
+  <path d="M320,380 L480,380 L520,640 L280,640 Z" fill="#F8F4ED"/>
+  <path d="M300,290 L500,290 L460,380 L340,380 Z" fill="#EFE9E0"/>
+  <!-- Ceramic mug -->
+  <rect x="520" y="530" width="110" height="110" rx="8" fill="#3A342E"/>
+  <path d="M630,555 C665,555 665,615 630,615" fill="none" stroke="#3A342E" stroke-width="14"/>
+  <!-- Linen napkin fold -->
+  <polygon points="110,690 340,665 390,820 140,850" fill="#F4EFE7"/>
+</svg>

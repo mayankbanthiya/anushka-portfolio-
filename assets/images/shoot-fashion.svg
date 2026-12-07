@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="faBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EAE3D8"/>
+      <stop offset="100%" stop-color="#D4C7B6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#faBg)"/>
+  <!-- Architectural sunlit wall -->
+  <polygon points="0,0 520,0 240,1000 0,1000" fill="#F8F5F0" opacity="0.55"/>
+  <!-- Draped linen garment silhouette -->
+  <path d="M290,260 L510,260 L565,840 L235,840 Z" fill="#F6F2EB"/>
+  <path d="M350,260 L400,380 L450,260" fill="none" stroke="#B8A996" stroke-width="2.5"/>
+  <line x1="400" y1="380" x2="400" y2="840" stroke="#C8BBA9" stroke-width="1.5"/>
+  <rect x="260" y="510" width="280" height="18" fill="#8C735B" opacity="0.7"/>
+  <text x="400" y="160" text-anchor="middle" font-family="Georgia, serif" font-size="20" letter-spacing="6" fill="#59554E">RESORT · CAPSULE</text>
+</svg>
